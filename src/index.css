@@ -1,0 +1,32 @@
+.App {
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.grid {
+  display: grid;
+  max-width: 300px;
+  width: 100%;
+  padding: 1.2rem;
+  border: 1px solid #000;
+  gap: 20px;
+}
+
+.cell {
+  background-color: transparent;
+  height: 0;
+  padding-bottom: 100%;
+  border: 1px solid #000;
+}
+
+.cell-activated {
+  background-color: green;
+}
